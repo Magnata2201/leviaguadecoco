@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Água de Coco Levi | O Verdadeiro Sabor da Natureza</title>
+    <link rel="icon" type="image/jpeg" href="09.png">
+    <link rel="apple-touch-icon" href="09.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'levi-blue-dark': '#004a8c',
+                        'levi-blue-light': '#0084d6',
+                        'levi-green': '#00a650',
+                        'levi-sand': '#fdf5e6',
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        section { scroll-margin-top: 80px; }
+        .bg-pattern {
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDQwIDQwIj48ZyBmaWxsLXJ1bGU9ImV2ZW5vZGQiPjxnIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4zIj48cGF0aCBkPSJNMCAwaDQwdjQwSDBWMHptMjAgMjBoMjB2MjBIMjBWMjB6TTAgMjBoMjB2MjBIMFYyMHoyMCAwaDIwdjIwSDIwVjB6Ii8+PC9nPjwvZz48L3N2Zz4=');
+        }
+        /* Classes para animação de scroll */
+        .reveal { transition: all 0.8s ease-out; opacity: 0; transform: translateY(30px); }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased overflow-x-hidden">
+
+    <a href="https://wa.me/5511972187346?text=Olá,%20vi%20o%20site%20e%20quero%20fazer%20um%20pedido%20da%20Água%20de%20Coco%20Levi!" 
+       target="_blank" 
+       class="fixed bottom-6 right-6 z-50 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-all transform hover:scale-110 animate-bounce md:hidden">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <header id="main-header" class="bg-white fixed w-full top-0 z-40 transition-all duration-300 h-20 flex items-center">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-crown text-levi-blue-light text-2xl"></i>
+                <span class="text-3xl font-extrabold text-levi-blue-dark tracking-tighter">LEVI</span>
+                <span class="text-xs text-levi-green font-bold self-end bg-green-100 px-2 py-0.5 rounded">NATURAL</span>
+            </div>
+            
+            <div class="hidden md:flex items-center gap-8 font-medium text-gray-700">
+                <a href="#inicio" class="hover:text-levi-blue-light transition">Início</a>
+                <a href="#beneficios" class="hover:text-levi-blue-light transition">Benefícios</a>
+                <a href="#produtos" class="hover:text-levi-blue-light transition">Tamanhos</a>
+                <a href="#faq" class="hover:text-levi-blue-light transition">Dúvidas</a>
+                <a href="https://wa.me/5511972187346" target="_blank" class="bg-levi-blue-light text-white px-6 py-2 rounded-full font-bold hover:bg-levi-blue-dark transition flex items-center gap-2 shadow-md hover:shadow-lg transform hover:-translate-y-0.5">
+                    <i class="fab fa-whatsapp text-lg"></i> Peça Já
+                </a>
+            </div>
+
+            <button id="mobile-menu-btn" class="md:hidden text-2xl text-levi-blue-dark focus:outline-none">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+        
+        <div id="mobile-menu" class="absolute top-20 left-0 w-full bg-white shadow-xl hidden flex-col border-t border-gray-100 transition-all">
+            <a href="#inicio" class="p-4 text-gray-700 font-medium border-b border-gray-50 text-center">Início</a>
+            <a href="#beneficios" class="p-4 text-gray-700 font-medium border-b border-gray-50 text-center">Benefícios</a>
+            <a href="#produtos" class="p-4 text-gray-700 font-medium border-b border-gray-50 text-center">Tamanhos</a>
+            <a href="#faq" class="p-4 text-gray-700 font-medium border-b border-gray-50 text-center">Dúvidas Frequentes</a>
+        </div>
+    </header>
+
+    <section id="inicio" class="pt-28 md:pt-40 pb-16 bg-levi-blue-light text-white bg-pattern overflow-hidden">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+            <div class="text-center md:text-left order-2 md:order-1 reveal">
+                <span class="inline-block bg-white/20 text-white font-bold px-4 py-1 rounded-full mb-4 text-sm tracking-wide border border-white/30 backdrop-blur-sm">
+                    <i class="fas fa-star mr-1 text-yellow-300"></i> O SUCESSO DA REGIÃO
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight tracking-tighter mb-6">
+                    A Água de Coco Mais <span class="text-yellow-300">Fresca da Cidade.</span>
+                </h1>
+                <p class="text-lg md:text-xl text-blue-50 mb-10 font-light leading-relaxed max-w-lg mx-auto md:mx-0">
+                    Saborosa, saudável e 100% natural. Sem adição de açúcares ou conservantes. Entregamos a verdadeira essência do coqueiro na sua porta.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="https://wa.me/5511972187346" target="_blank" class="bg-green-500 hover:bg-green-600 text-white text-center px-8 py-4 rounded-xl font-bold text-lg shadow-xl shadow-green-500/30 transition-all transform hover:-translate-y-1 flex items-center justify-center gap-3">
+                        <i class="fab fa-whatsapp text-2xl"></i> PEDIR PELO WHATSAPP
+                    </a>
+                </div>
+            </div>
+            <div class="order-1 md:order-2 flex justify-center md:justify-end reveal" style="transition-delay: 200ms;">
+                <div class="relative group">
+                    <div class="absolute -inset-4 bg-white/20 rounded-full blur-2xl group-hover:bg-white/30 transition duration-500"></div>
+                    <img src="01.png" alt="Menino feliz com água de coco Levi" class="relative rounded-full w-72 h-72 md:w-[400px] md:h-[400px] object-cover border-8 border-white shadow-2xl">
+                    <div class="absolute bottom-4 -right-4 bg-yellow-400 text-levi-blue-dark font-black px-6 py-3 rounded-2xl rotate-6 shadow-xl text-lg border-2 border-white">
+                        100% PURA
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="py-24 bg-white relative">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-levi-green uppercase tracking-widest mb-2">Qualidade Comprovada</h2>
+                <p class="text-3xl md:text-5xl font-extrabold text-levi-blue-dark tracking-tighter">Por que escolher a <span class="text-levi-green">Levi?</span></p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,166,80,0.1)] transition-all transform hover:-translate-y-2 reveal">
+                    <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center text-levi-blue-light text-3xl mb-6">
+                        <i class="fas fa-droplet"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-levi-blue-dark mb-3">Hidratação Máxima</h3>
+                    <p class="text-gray-600">Isotônico natural perfeito para repor líquidos de forma rápida e saborosa.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,166,80,0.1)] transition-all transform hover:-translate-y-2 reveal" style="transition-delay: 100ms;">
+                    <div class="w-16 h-16 bg-green-50 rounded-2xl flex items-center justify-center text-levi-green text-3xl mb-6">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-levi-blue-dark mb-3">0% Aditivos</h3>
+                    <p class="text-gray-600">Sem conservantes, corantes ou açúcares. Apenas o que a natureza produziu.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,166,80,0.1)] transition-all transform hover:-translate-y-2 reveal" style="transition-delay: 200ms;">
+                    <div class="w-16 h-16 bg-yellow-50 rounded-2xl flex items-center justify-center text-yellow-500 text-3xl mb-6">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-levi-blue-dark mb-3">Rica em Minerais</h3>
+                    <p class="text-gray-600">Fonte de potássio e vitaminas que garantem energia para o seu dia a dia.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgb(0,166,80,0.1)] transition-all transform hover:-translate-y-2 reveal" style="transition-delay: 300ms;">
+                    <div class="w-16 h-16 bg-red-50 rounded-2xl flex items-center justify-center text-red-500 text-3xl mb-6">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-levi-blue-dark mb-3">Feita com Carinho</h3>
+                    <p class="text-gray-600">Processo rigoroso de higiene e seleção para entregar o melhor para sua família.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-0 reveal">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="bg-levi-blue-dark rounded-[3rem] overflow-hidden flex flex-col md:flex-row items-stretch shadow-2xl">
+                <div class="md:w-1/2 p-10 md:p-16 flex flex-col justify-center text-white">
+                    <h2 class="text-3xl md:text-4xl font-extrabold mb-6">Do coqueiro nativo para a sua mesa.</h2>
+                    <p class="text-blue-100 text-lg mb-8">Nossos frutos são cultivados com respeito à natureza. Envasamos com precisão para garantir que você sinta o sabor de abrir um coco na beira da praia.</p>
+                    <ul class="space-y-4 font-medium">
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-levi-green text-xl"></i> Polpa preservada</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-levi-green text-xl"></i> Plantio sustentável</li>
+                        <li class="flex items-center gap-3"><i class="fas fa-check-circle text-levi-green text-xl"></i> Higiene total no envase</li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2 min-h-[300px] relative">
+                    <img src="04.jpeg" alt="Fazenda de Coco Levi" class="absolute inset-0 w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="py-24 bg-gray-50 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <h2 class="text-sm font-bold text-levi-blue-light uppercase tracking-widest mb-2">Catálogo</h2>
+                <p class="text-3xl md:text-5xl font-extrabold text-levi-blue-dark tracking-tighter">Escolha o seu <span class="text-levi-blue-light">tamanho ideal.</span></p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto items-end">
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 text-center shadow-lg hover:shadow-xl transition-all reveal">
+                    <img src="06.png" alt="Garrafa 300ml" class="w-32 h-40 object-cover object-left mx-auto mb-6 mix-blend-multiply drop-shadow-md scale-90">
+                    <span class="inline-block bg-gray-100 text-gray-600 px-4 py-1 rounded-full font-bold text-xs mb-4">INDIVIDUAL</span>
+                    <h3 class="text-2xl font-black text-levi-blue-dark mb-2">300 ml</h3>
+                    <p class="text-gray-500 text-sm mb-8 h-10">Tamanho prático para o lanche ou corrida.</p>
+                    <a href="https://wa.me/5511972187346?text=Quero%20pedir%20a%20Água%20de%20Coco%20Levi%20de%20300ml" class="block w-full border-2 border-levi-blue-light text-levi-blue-light hover:bg-levi-blue-light hover:text-white py-3 rounded-xl font-bold transition">Pedir 300ml</a>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border-2 border-levi-green text-center shadow-2xl relative transform md:-translate-y-8 reveal" style="transition-delay: 100ms;">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2 bg-levi-green text-white px-6 py-1 rounded-full font-bold text-sm whitespace-nowrap shadow-md">
+                        MAIS VENDIDO
+                    </div>
+                    <img src="07.png" alt="Garrafa 500ml" class="w-36 h-48 object-cover object-center mx-auto mb-6 mix-blend-multiply drop-shadow-lg">
+                    <h3 class="text-3xl font-black text-levi-blue-dark mb-2">500 ml</h3>
+                    <p class="text-gray-600 text-base mb-8 h-12">A medida exata para o seu treino ou refeição saudável.</p>
+                    <a href="https://wa.me/5511972187346?text=Quero%20pedir%20a%20Água%20de%20Coco%20Levi%20de%20500ml" class="flex items-center justify-center gap-2 w-full bg-levi-green text-white hover:bg-green-600 py-4 rounded-xl font-bold text-lg shadow-lg hover:shadow-xl transition-all">
+                        <i class="fab fa-whatsapp"></i> Pedir 500ml
+                    </a>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 text-center shadow-lg hover:shadow-xl transition-all reveal" style="transition-delay: 200ms;">
+                    <img src="08.png" alt="Garrafa 1L" class="w-40 h-56 object-cover object-right mx-auto mb-6 mix-blend-multiply drop-shadow-md">
+                    <span class="inline-block bg-yellow-100 text-yellow-700 px-4 py-1 rounded-full font-bold text-xs mb-4">FAMÍLIA</span>
+                    <h3 class="text-2xl font-black text-levi-blue-dark mb-2">1 Litro</h3>
+                    <p class="text-gray-500 text-sm mb-8 h-10">Economia e frescor para compartilhar com a família.</p>
+                    <a href="https://wa.me/5511972187346?text=Quero%20pedir%20a%20Água%20de%20Coco%20Levi%20de%201L" class="block w-full border-2 border-yellow-400 text-yellow-600 hover:bg-yellow-400 hover:text-yellow-900 py-3 rounded-xl font-bold transition">Pedir 1 Litro</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-levi-blue-dark text-center mb-12 reveal">O que nossos clientes dizem</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-6 rounded-2xl reveal">
+                    <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 mb-4 italic">"A melhor água de coco que já tomei! Parece que acabei de abrir o coco na praia. A entrega foi super rápida."</p>
+                    <p class="font-bold text-levi-blue-dark">- Mariana S.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-2xl reveal" style="transition-delay: 100ms;">
+                    <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 mb-4 italic">"Compro a de 1 litro toda semana para a família. Não tem gosto artificial de conservante. Recomendo muito!"</p>
+                    <p class="font-bold text-levi-blue-dark">- Roberto A.</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-2xl reveal" style="transition-delay: 200ms;">
+                    <div class="flex text-yellow-400 mb-4"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <p class="text-gray-600 mb-4 italic">"Levo a de 300ml pra academia todos os dias. Muito refrescante e a garrafa é super prática."</p>
+                    <p class="font-bold text-levi-blue-dark">- Juliana F.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 bg-levi-sand">
+        <div class="container mx-auto px-4 max-w-3xl reveal">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-levi-blue-dark text-center mb-10">Dúvidas Frequentes</h2>
+            <div class="space-y-4">
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg text-levi-blue-dark mb-2">A água tem adição de açúcar ou conservantes?</h3>
+                    <p class="text-gray-600 text-sm">Não! A Água de Coco Levi é 100% natural, envasada diretamente da fruta sem a adição de qualquer produto químico ou açúcar.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg text-levi-blue-dark mb-2">Como funciona a entrega?</h3>
+                    <p class="text-gray-600 text-sm">Fazemos entregas locais. Basta clicar no botão do WhatsApp, informar sua localização e consultar a taxa e o prazo com nossa equipe.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <h3 class="font-bold text-lg text-levi-blue-dark mb-2">Qual a validade do produto?</h3>
+                    <p class="text-gray-600 text-sm">Por ser um produto 100% natural, deve ser mantido refrigerado. A data de validade exata vai impressa no rótulo de cada garrafa (geralmente dura até 5 dias na geladeira).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 bg-levi-blue-dark text-white border-t-4 border-levi-green">
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8 items-center">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-crown text-yellow-400 text-2xl"></i>
+                    <span class="text-3xl font-extrabold tracking-tighter">LEVI</span>
+                </div>
+                <p class="text-blue-200 text-sm text-center md:text-left">Saborosa, Saudável e Fresca.</p>
+            </div>
+            <div class="flex justify-center gap-6">
+                <a href="https://wa.me/5511972187346" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-green-500 transition"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-pink-500 transition"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-xl hover:bg-blue-500 transition"><i class="fab fa-facebook-f"></i></a>
+            </div>
+            <div class="text-blue-200 text-sm text-center md:text-right">
+                <p>&copy; 2026 Água de Coco Levi.</p>
+                <p>Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Lógica do Menu Mobile
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+        
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+            menu.classList.toggle('flex');
+        });
+
+        // Fechar menu ao clicar num link
+        menu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+                menu.classList.remove('flex');
+            });
+        });
+
+        // Efeito de sombra no cabeçalho ao rolar
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 10) {
+                header.classList.add('shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                header.classList.remove('bg-white');
+            } else {
+                header.classList.remove('shadow-md', 'bg-white/95', 'backdrop-blur-sm');
+                header.classList.add('bg-white');
+            }
+        });
+
+        // Efeito Reveal (aparecer suavemente no scroll)
+        function reveal() {
+            var reveals = document.querySelectorAll(".reveal");
+            for (var i = 0; i < reveals.length; i++) {
+                var windowHeight = window.innerHeight;
+                var elementTop = reveals[i].getBoundingClientRect().top;
+                var elementVisible = 100; // Começa a revelar 100px antes
+                if (elementTop < windowHeight - elementVisible) {
+                    reveals[i].classList.add("active");
+                }
+            }
+        }
+        window.addEventListener("scroll", reveal);
+        reveal(); // Chama uma vez no carregamento
+    </script>
+</body>
+</html>
